@@ -289,7 +289,7 @@ function HomePage({ content, language, navigate, t }) {
         <div className="factory-primary-layout">
           <figure className="factory-primary-visual">
             <div className="factory-media">
-              <img className="factory-panorama" src={factoryImage} alt="NISDON safety footwear manufacturing facility" />
+              <img className="factory-panorama" src={factoryImage} alt="NISDON safety footwear manufacturing facility" fetchPriority="high" decoding="async" />
               <span className="force-ltr">GAOMI · SHANDONG · CHINA</span>
             </div>
           </figure>
