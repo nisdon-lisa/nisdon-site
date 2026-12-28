@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">NISDON horizontal logo</title>
+  <desc id="desc">The supplied N S D shield artwork paired with the NISDON wordmark in a professional horizontal arrangement.</desc>
+  <image href="nisdon-shield-mark.png" x="100" y="85" width="330" height="350" preserveAspectRatio="xMidYMid meet"/>
+  <rect x="495" y="125" width="10" height="270" fill="#E8752A"/>
+  <text x="572" y="295" fill="#164B91" font-family="Arial, Helvetica, sans-serif" font-size="182" font-weight="800" letter-spacing="8">NISDON</text>
+  <rect x="579" y="342" width="805" height="9" fill="#164B91"/>
+</svg>

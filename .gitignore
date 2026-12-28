@@ -1,0 +1,14 @@
+node_modules/
+.pnpm-store/
+.vercel/
+.wrangler/
+.chrome-product-*/
+.preview-logs/
+.tmp-product-review/
+.superpowers/
+dist/
+versions/
+nisdon-source/
+nisdon-website/
+vercel-hostname-fix.cjs
+*.log

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1450 430" role="img" aria-labelledby="title desc">
+  <title id="title">NISDON concept B logo</title>
+  <desc id="desc">A compact industrial N monogram built from navy and orange structural bands with the NISDON wordmark.</desc>
+  <g transform="translate(58 51)">
+    <!-- Concept B: an engineered monogram rather than a shield. The outer form is intentionally simple for moulding and embroidery. -->
+    <path fill="#102F50" d="M24 0h248c13 0 24 11 24 24v248c0 13-11 24-24 24H24C11 296 0 285 0 272V24C0 11 11 0 24 0Z"/>
+    <!-- Two parallel orange bands create the D-side rhythm and a forward-motion cue. -->
+    <path fill="#E9782E" d="M205 42h49v212h-49zM148 42h27v63l-27 27V42Zm0 149 27-27v90h-27v-63Z"/>
+    <!-- The white N is a single continuous structural ribbon, optimized for clear contrast at small sizes. -->
+    <path fill="#FFF" d="M42 42h49l76 110V42h49v212h-49L91 144v110H42V42Z"/>
+    <!-- Navy counter makes the diagonal visibly interlock with the orange construction. -->
+    <path fill="#102F50" d="M91 73v57l76 110v-57L91 73Z"/>
+  </g>
+  <g fill="#102F50">
+    <text x="415" y="217" font-family="Arial, Helvetica, sans-serif" font-size="151" font-weight="800" letter-spacing="4">NISDON</text>
+    <path fill="#E9782E" d="M420 260h184v9H420z"/>
+  </g>
+</svg>

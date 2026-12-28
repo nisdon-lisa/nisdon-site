@@ -1,0 +1,16 @@
+node_modules/
+.pnpm-store/
+.chrome-product-006/
+dist/
+versions/
+tmp/
+comparison/
+docs/
+建站SKILL/
+图册原图/
+.codex-preview.*.log
+vite-*.log
+product-001-preview.png
+product-001-gallery-desktop.jpg
+product-001-gallery-desktop.png
+product-001-gallery-mobile.png

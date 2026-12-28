@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 380" role="img" aria-labelledby="title">
+  <title id="title">NISDON monochrome shield mark</title>
+  <path fill="currentColor" d="M150 0 276 56v118c0 78-45 145-126 190C69 319 24 252 24 174V56L150 0Z"/>
+  <path fill="#fff" d="M76 93h39l73 101V93h40v176h-39l-73-101v101H76V93Z"/>
+  <path fill="currentColor" d="M116 113v45l72 99v-45l-72-99Z"/>
+</svg>

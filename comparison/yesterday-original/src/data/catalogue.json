@@ -1,0 +1,3204 @@
+[
+  {
+    "id": "001",
+    "model": "001",
+    "name": "NISDON Safety Footwear 001",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "001-shoe-90.png",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "002",
+    "model": "002",
+    "name": "NISDON Safety Footwear 002",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "002.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "003",
+    "model": "003",
+    "name": "NISDON Safety Footwear 003",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "003.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "004",
+    "model": "004",
+    "name": "NISDON Safety Footwear 004",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "004.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "005",
+    "model": "005",
+    "name": "NISDON Safety Footwear 005",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "005.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "006",
+    "model": "006",
+    "name": "NISDON Safety Footwear 006",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "006.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "007",
+    "model": "007",
+    "name": "NISDON Safety Footwear 007",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "007.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "008",
+    "model": "008",
+    "name": "NISDON Safety Footwear 008",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "008.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "009",
+    "model": "009",
+    "name": "NISDON Safety Footwear 009",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "009.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "010",
+    "model": "010",
+    "name": "NISDON Safety Footwear 010",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "010.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "011",
+    "model": "011",
+    "name": "NISDON Safety Footwear 011",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "011.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "012",
+    "model": "012",
+    "name": "NISDON Safety Footwear 012",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "012.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "013",
+    "model": "013",
+    "name": "NISDON Safety Footwear 013",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "013.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "014",
+    "model": "014",
+    "name": "NISDON Safety Footwear 014",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "014.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "015",
+    "model": "015",
+    "name": "NISDON Safety Footwear 015",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "015.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "016",
+    "model": "016",
+    "name": "NISDON Safety Footwear 016",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "016.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "017",
+    "model": "017",
+    "name": "NISDON Safety Footwear 017",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "017.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "018",
+    "model": "018",
+    "name": "NISDON Safety Footwear 018",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "018.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "019",
+    "model": "019",
+    "name": "NISDON Safety Footwear 019",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "019.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "020",
+    "model": "020",
+    "name": "NISDON Safety Footwear 020",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "020.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "021",
+    "model": "021",
+    "name": "NISDON Safety Footwear 021",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "021.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "022",
+    "model": "022",
+    "name": "NISDON Safety Footwear 022",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "022.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "023",
+    "model": "023",
+    "name": "NISDON Safety Footwear 023",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "023.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "024",
+    "model": "024",
+    "name": "NISDON Safety Footwear 024",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "024.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "025",
+    "model": "025",
+    "name": "NISDON Safety Footwear 025",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "025.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "026",
+    "model": "026",
+    "name": "NISDON Safety Footwear 026",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "026.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "027",
+    "model": "027",
+    "name": "NISDON Safety Footwear 027",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "027.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "028",
+    "model": "028",
+    "name": "NISDON Safety Footwear 028",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "028.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "029",
+    "model": "029",
+    "name": "NISDON Safety Footwear 029",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "029.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "030",
+    "model": "030",
+    "name": "NISDON Safety Footwear 030",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "030.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "031",
+    "model": "031",
+    "name": "NISDON Safety Footwear 031",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "031.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "032",
+    "model": "032",
+    "name": "NISDON Safety Footwear 032",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "032.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "033",
+    "model": "033",
+    "name": "NISDON Safety Footwear 033",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "033.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "034",
+    "model": "034",
+    "name": "NISDON Safety Footwear 034",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "034.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "035",
+    "model": "035",
+    "name": "NISDON Safety Footwear 035",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "035.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "036",
+    "model": "036",
+    "name": "NISDON Safety Footwear 036",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "036.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "037",
+    "model": "037",
+    "name": "NISDON Safety Footwear 037",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "037.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "038",
+    "model": "038",
+    "name": "NISDON Safety Footwear 038",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "038.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "039",
+    "model": "039",
+    "name": "NISDON Safety Footwear 039",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "039.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "040",
+    "model": "040",
+    "name": "NISDON Safety Footwear 040",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "040.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "041",
+    "model": "041",
+    "name": "NISDON Safety Footwear 041",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "041.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "042",
+    "model": "042",
+    "name": "NISDON Safety Footwear 042",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "042.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "043",
+    "model": "043",
+    "name": "NISDON Safety Footwear 043",
+    "function": "IMPACT / PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "043.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "044",
+    "model": "044",
+    "name": "NISDON Safety Footwear 044",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "044.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "045",
+    "model": "045",
+    "name": "NISDON Safety Footwear 045",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "045.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "046",
+    "model": "046",
+    "name": "NISDON Safety Footwear 046",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "046.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "047",
+    "model": "047",
+    "name": "NISDON Safety Footwear 047",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "047.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "048",
+    "model": "048",
+    "name": "NISDON Safety Footwear 048",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "048.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "049",
+    "model": "049",
+    "name": "NISDON Safety Footwear 049",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "049.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "050",
+    "model": "050",
+    "name": "NISDON Safety Footwear 050",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "050.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "051",
+    "model": "051",
+    "name": "NISDON Safety Footwear 051",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "051.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "052",
+    "model": "052",
+    "name": "NISDON Safety Footwear 052",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "052.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "053",
+    "model": "053",
+    "name": "NISDON Safety Footwear 053",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "053.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "054",
+    "model": "054",
+    "name": "NISDON Safety Footwear 054",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "054.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "055",
+    "model": "055",
+    "name": "NISDON Safety Footwear 055",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "055.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "056",
+    "model": "056",
+    "name": "NISDON Safety Footwear 056",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "056.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "057",
+    "model": "057",
+    "name": "NISDON Safety Footwear 057",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "057.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "058",
+    "model": "058",
+    "name": "NISDON Safety Footwear 058",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "058.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "059",
+    "model": "059",
+    "name": "NISDON Safety Footwear 059",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "059.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "060",
+    "model": "060",
+    "name": "NISDON Safety Footwear 060",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "060.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "061",
+    "model": "061",
+    "name": "NISDON Safety Footwear 061",
+    "function": "IMPACT/PUNCTURE/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "061.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "062",
+    "model": "062",
+    "name": "NISDON Safety Footwear 062",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "062.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "063",
+    "model": "063",
+    "name": "NISDON Safety Footwear 063",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "063.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "064",
+    "model": "064",
+    "name": "NISDON Safety Footwear 064",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "064.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "065",
+    "model": "065",
+    "name": "NISDON Safety Footwear 065",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "065.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "066",
+    "model": "066",
+    "name": "NISDON Safety Footwear 066",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "066.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "067",
+    "model": "067",
+    "name": "NISDON Safety Footwear 067",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "067.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "068",
+    "model": "068",
+    "name": "NISDON Safety Footwear 068",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "068.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "069",
+    "model": "069",
+    "name": "NISDON Safety Footwear 069",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "069.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "070",
+    "model": "070",
+    "name": "NISDON Safety Footwear 070",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "070.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "071",
+    "model": "071",
+    "name": "NISDON Safety Footwear 071",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "071.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "072",
+    "model": "072",
+    "name": "NISDON Safety Footwear 072",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "072.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "073",
+    "model": "073",
+    "name": "NISDON Safety Footwear 073",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "073.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "074",
+    "model": "074",
+    "name": "NISDON Safety Footwear 074",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "074.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "075",
+    "model": "075",
+    "name": "NISDON Safety Footwear 075",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "075.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "076",
+    "model": "076",
+    "name": "NISDON Safety Footwear 076",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "076.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "077",
+    "model": "077",
+    "name": "NISDON Safety Footwear 077",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "077.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "078",
+    "model": "078",
+    "name": "NISDON Safety Footwear 078",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "078.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "079",
+    "model": "079",
+    "name": "NISDON Safety Footwear 079",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "079.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "080",
+    "model": "080",
+    "name": "NISDON Safety Footwear 080",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "080.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "081",
+    "model": "081",
+    "name": "NISDON Safety Footwear 081",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "081.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "082",
+    "model": "082",
+    "name": "NISDON Safety Footwear 082",
+    "function": "IMPACT/PUNCTURE/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "082.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "083",
+    "model": "083",
+    "name": "NISDON Safety Footwear 083",
+    "function": "IMPACT/PUNCTURE/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "083.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "084",
+    "model": "084",
+    "name": "NISDON Safety Footwear 084",
+    "function": "IMPACT/PUNCTURE/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "084.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "085",
+    "model": "085",
+    "name": "NISDON Safety Footwear 085",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "085.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "086",
+    "model": "086",
+    "name": "NISDON Safety Footwear 086",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "086.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "087",
+    "model": "087",
+    "name": "NISDON Safety Footwear 087",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "087.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "088",
+    "model": "088",
+    "name": "NISDON Safety Footwear 088",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "088.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "089",
+    "model": "089",
+    "name": "NISDON Safety Footwear 089",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "089.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "090",
+    "model": "090",
+    "name": "NISDON Safety Footwear 090",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "090.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "091",
+    "model": "091",
+    "name": "NISDON Safety Footwear 091",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "091.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "092",
+    "model": "092",
+    "name": "NISDON Safety Footwear 092",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "092.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "093",
+    "model": "093",
+    "name": "NISDON Safety Footwear 093",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "093.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "094",
+    "model": "094",
+    "name": "NISDON Safety Footwear 094",
+    "function": "I IMPACT/PUNCTURE/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "094.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "095",
+    "model": "095",
+    "name": "NISDON Safety Footwear 095",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "095.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "096",
+    "model": "096",
+    "name": "NISDON Safety Footwear 096",
+    "function": "IMPACT/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "096.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "097",
+    "model": "097",
+    "name": "NISDON Safety Footwear 097",
+    "function": "IMPACT/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "097.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "098",
+    "model": "098",
+    "name": "NISDON Safety Footwear 098",
+    "function": "IMPACT/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "098.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "099",
+    "model": "099",
+    "name": "NISDON Safety Footwear 099",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "099.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "100",
+    "model": "100",
+    "name": "NISDON Safety Footwear 100",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "100.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "101",
+    "model": "101",
+    "name": "NISDON Safety Footwear 101",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "101.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "102",
+    "model": "102",
+    "name": "NISDON Safety Footwear 102",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "102.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "103",
+    "model": "103",
+    "name": "NISDON Safety Footwear 103",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "103.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "104",
+    "model": "104",
+    "name": "NISDON Safety Footwear 104",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "104.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "105",
+    "model": "105",
+    "name": "NISDON Safety Footwear 105",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "105.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "106",
+    "model": "106",
+    "name": "NISDON Safety Footwear 106",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "106.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "107",
+    "model": "107",
+    "name": "NISDON Safety Footwear 107",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "107.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "108",
+    "model": "108",
+    "name": "NISDON Safety Footwear 108",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "108.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "109",
+    "model": "109",
+    "name": "NISDON Safety Footwear 109",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "109.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "110",
+    "model": "110",
+    "name": "NISDON Safety Footwear 110",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "110.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "111",
+    "model": "111",
+    "name": "NISDON Safety Footwear 111",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "111.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "112",
+    "model": "112",
+    "name": "NISDON Safety Footwear 112",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "112.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "113",
+    "model": "113",
+    "name": "NISDON Safety Footwear 113",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "113.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "114",
+    "model": "114",
+    "name": "NISDON Safety Footwear 114",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "114.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "115",
+    "model": "115",
+    "name": "NISDON Safety Footwear 115",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "115.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "116",
+    "model": "116",
+    "name": "NISDON Safety Footwear 116",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "116.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "117",
+    "model": "117",
+    "name": "NISDON Safety Footwear 117",
+    "function": "IIMPACT/PUNCTURE/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "117.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "118",
+    "model": "118",
+    "name": "NISDON Safety Footwear 118",
+    "function": "IMPACT / PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "118.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "119",
+    "model": "119",
+    "name": "NISDON Safety Footwear 119",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "119.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "120",
+    "model": "120",
+    "name": "NISDON Safety Footwear 120",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "120.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "121",
+    "model": "121",
+    "name": "NISDON Safety Footwear 121",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "121.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "122",
+    "model": "122",
+    "name": "NISDON Safety Footwear 122",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "122.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "123",
+    "model": "123",
+    "name": "NISDON Safety Footwear 123",
+    "function": "IIMPACT/PUNCTURE/ HEAT-RESISTANT",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "123.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "heat-resistant",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "124",
+    "model": "124",
+    "name": "NISDON Safety Footwear 124",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "124.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "125",
+    "model": "125",
+    "name": "NISDON Safety Footwear 125",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "125.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "126",
+    "model": "126",
+    "name": "NISDON Safety Footwear 126",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "126.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "127",
+    "model": "127",
+    "name": "NISDON Safety Footwear 127",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "127.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "128",
+    "model": "128",
+    "name": "NISDON Safety Footwear 128",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "128.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "129",
+    "model": "129",
+    "name": "NISDON Safety Footwear 129",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "129.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "130",
+    "model": "130",
+    "name": "NISDON Safety Footwear 130",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "130.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "131",
+    "model": "131",
+    "name": "NISDON Safety Footwear 131",
+    "function": "IMPACT/PUNCTURE",
+    "material": "AIR-CUSHION OUTSOLE",
+    "size": "36-46",
+    "image": "131.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "air-cushion"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "132",
+    "model": "132",
+    "name": "NISDON Safety Footwear 132",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "132.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "133",
+    "model": "133",
+    "name": "NISDON Safety Footwear 133",
+    "function": "I MPACT / PUNCTURE / ANTISTATIC",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "133.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "134",
+    "model": "134",
+    "name": "NISDON Safety Footwear 134",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "134.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "135",
+    "model": "135",
+    "name": "Editable product slot 135",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "135.jpg",
+    "isPlaceholder": true,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "This catalogue position is reserved for a new product. Use the editor to replace its image and specifications."
+  },
+  {
+    "id": "136",
+    "model": "136",
+    "name": "NISDON Safety Footwear 136",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "136.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "137",
+    "model": "137",
+    "name": "NISDON Safety Footwear 137",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "137.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "138",
+    "model": "138",
+    "name": "NISDON Safety Footwear 138",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "138.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "139",
+    "model": "139",
+    "name": "NISDON Safety Footwear 139",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "139.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "140",
+    "model": "140",
+    "name": "NISDON Safety Footwear 140",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "140.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "141",
+    "model": "141",
+    "name": "NISDON Safety Footwear 141",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "141.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "142",
+    "model": "142",
+    "name": "NISDON Safety Footwear 142",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "142.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "143",
+    "model": "143",
+    "name": "NISDON Safety Footwear 143",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "143.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "144",
+    "model": "144",
+    "name": "Editable product slot 144",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "144.jpg",
+    "isPlaceholder": true,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "This catalogue position is reserved for a new product. Use the editor to replace its image and specifications."
+  },
+  {
+    "id": "145",
+    "model": "145",
+    "name": "NISDON Safety Footwear 145",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "145.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "146",
+    "model": "146",
+    "name": "NISDON Safety Footwear 146",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "146.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "147",
+    "model": "147",
+    "name": "NISDON Safety Footwear 147",
+    "function": "IMPACT / PUNCTURE / ANTISTATIC",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "147.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "148",
+    "model": "148",
+    "name": "NISDON Safety Footwear 148",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "148.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "149",
+    "model": "149",
+    "name": "NISDON Safety Footwear 149",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "149.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "150",
+    "model": "150",
+    "name": "NISDON Safety Footwear 150",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "150.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "151",
+    "model": "151",
+    "name": "NISDON Safety Footwear 151",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "151.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "152",
+    "model": "152",
+    "name": "NISDON Safety Footwear 152",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "152.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "153",
+    "model": "153",
+    "name": "Editable product slot 153",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "153.jpg",
+    "isPlaceholder": true,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "This catalogue position is reserved for a new product. Use the editor to replace its image and specifications."
+  },
+  {
+    "id": "154",
+    "model": "154",
+    "name": "NISDON Safety Footwear 154",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA+ RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "154.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "155",
+    "model": "155",
+    "name": "NISDON Safety Footwear 155",
+    "function": "IMPACT / PUNCTURE",
+    "material": "EVA+RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "155.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "156",
+    "model": "156",
+    "name": "NISDON Safety Footwear 156",
+    "function": "IMPACT / PUNCTURE",
+    "material": "EVA+RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "156.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "157",
+    "model": "157",
+    "name": "NISDON Safety Footwear 157",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "157.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "158",
+    "model": "158",
+    "name": "NISDON Safety Footwear 158",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "158.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "159",
+    "model": "159",
+    "name": "NISDON Safety Footwear 159",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "159.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "160",
+    "model": "160",
+    "name": "NISDON Safety Footwear 160",
+    "function": "IMPACT / PUNCTURE",
+    "material": "AIR-CUSHION OUTSOLE",
+    "size": "36-46",
+    "image": "160.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "air-cushion"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "161",
+    "model": "161",
+    "name": "NISDON Safety Footwear 161",
+    "function": "IMPACT / PUNCTURE",
+    "material": "EVA+RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "161.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "162",
+    "model": "162",
+    "name": "NISDON Safety Footwear 162",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "162.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "163",
+    "model": "163",
+    "name": "NISDON Safety Footwear 163",
+    "function": "IMPACT/PUNCTURE",
+    "material": "AIR-CUSHION OUTSOLE",
+    "size": "36-46",
+    "image": "163.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "air-cushion"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "164",
+    "model": "164",
+    "name": "NISDON Safety Footwear 164",
+    "function": "IMPACT / PUNCTURE",
+    "material": "AIR-CUSHION OUTSOLE",
+    "size": "36-46",
+    "image": "164.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "air-cushion"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "165",
+    "model": "165",
+    "name": "NISDON Safety Footwear 165",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "165.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "166",
+    "model": "166",
+    "name": "NISDON Safety Footwear 166",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "166.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "167",
+    "model": "167",
+    "name": "NISDON Safety Footwear 167",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "167.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "168",
+    "model": "168",
+    "name": "NISDON Safety Footwear 168",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "168.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "169",
+    "model": "169",
+    "name": "NISDON Safety Footwear 169",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "169.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "170",
+    "model": "170",
+    "name": "NISDON Safety Footwear 170",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "170.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "171",
+    "model": "171",
+    "name": "NISDON Safety Footwear 171",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "171.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "172",
+    "model": "172",
+    "name": "NISDON Safety Footwear 172",
+    "function": "IMPACT/PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "172.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "173",
+    "model": "173",
+    "name": "NISDON Safety Footwear 173",
+    "function": "IMPACT / PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "173.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "174",
+    "model": "174",
+    "name": "NISDON Safety Footwear 174",
+    "function": "IMPACT / PUNCTURE",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "174.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "175",
+    "model": "175",
+    "name": "NISDON Safety Footwear 175",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "175.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "176",
+    "model": "176",
+    "name": "NISDON Safety Footwear 176",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "176.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "177",
+    "model": "177",
+    "name": "NISDON Safety Footwear 177",
+    "function": "IMPACT/PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "177.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "178",
+    "model": "178",
+    "name": "NISDON Safety Footwear 178",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "178.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "179",
+    "model": "179",
+    "name": "NISDON Safety Footwear 179",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "179.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "180",
+    "model": "180",
+    "name": "NISDON Safety Footwear 180",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "180.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "181",
+    "model": "181",
+    "name": "NISDON Safety Footwear 181",
+    "function": "IMPACT/PUNCTURE/INSULATION 10KV/WARM LINING",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "181.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "182",
+    "model": "182",
+    "name": "NISDON Safety Footwear 182",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "182.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "183",
+    "model": "183",
+    "name": "NISDON Safety Footwear 183",
+    "function": "IMPACT/PUNCTURE/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "183.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "184",
+    "model": "184",
+    "name": "NISDON Safety Footwear 184",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "184.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "185",
+    "model": "185",
+    "name": "NISDON Safety Footwear 185",
+    "function": "IMPACT/PUNCTURE/WARM LINING",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "185.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "186",
+    "model": "186",
+    "name": "NISDON Safety Footwear 186",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "186.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "187",
+    "model": "187",
+    "name": "NISDON Safety Footwear 187",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "187.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "188",
+    "model": "188",
+    "name": "NISDON Safety Footwear 188",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "188.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "189",
+    "model": "189",
+    "name": "NISDON Safety Footwear 189",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "189.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "190",
+    "model": "190",
+    "name": "NISDON Safety Footwear 190",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "190.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "191",
+    "model": "191",
+    "name": "NISDON Safety Footwear 191",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "191.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "192",
+    "model": "192",
+    "name": "NISDON Safety Footwear 192",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "192.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "193",
+    "model": "193",
+    "name": "NISDON Safety Footwear 193",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "193.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "194",
+    "model": "194",
+    "name": "NISDON Safety Footwear 194",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "194.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "195",
+    "model": "195",
+    "name": "NISDON Safety Footwear 195",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "195.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "196",
+    "model": "196",
+    "name": "NISDON Safety Footwear 196",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "196.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "197",
+    "model": "197",
+    "name": "NISDON Safety Footwear 197",
+    "function": "IMPACT/PUNCTURE/ANTISTATIC/WARM LINING",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "197.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "anti-static",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "198",
+    "model": "198",
+    "name": "NISDON Safety Footwear 198",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "198.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "199",
+    "model": "199",
+    "name": "NISDON Safety Footwear 199",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "199.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "200",
+    "model": "200",
+    "name": "NISDON Safety Footwear 200",
+    "function": "IMPACT/PUNCTURE/WARM LINING",
+    "material": "EVA OUTSOLE",
+    "size": "36-46",
+    "image": "200.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "eva-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "201",
+    "model": "201",
+    "name": "NISDON Safety Footwear 201",
+    "function": "IMPACT/PUNCTURE/WARM LINING",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "201.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "202",
+    "model": "202",
+    "name": "NISDON Safety Footwear 202",
+    "function": "IMPACT/PUNCTURE/INSULATION 6KV/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "202.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "insulation",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "203",
+    "model": "203",
+    "name": "NISDON Safety Footwear 203",
+    "function": "IMPACT/PUNCTURE/WARM LINING",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "203.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "204",
+    "model": "204",
+    "name": "NISDON Safety Footwear 204",
+    "function": "IMPACT/PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "204.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "205",
+    "model": "205",
+    "name": "NISDON Safety Footwear 205",
+    "function": "IMPACT / PUNCTURE",
+    "material": "RUBBER OUTSOLE",
+    "size": "36-46",
+    "image": "205.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "rubber-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "206",
+    "model": "206",
+    "name": "NISDON Safety Footwear 206",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "206.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  },
+  {
+    "id": "207",
+    "model": "207",
+    "name": "NISDON Safety Footwear 207",
+    "function": "IMPACT / PUNCTURE",
+    "material": "INJECTED PU OUTSOLE",
+    "size": "36-46",
+    "image": "207.jpg",
+    "isPlaceholder": false,
+    "tags": [
+      "impact-puncture",
+      "pu-outsole"
+    ],
+    "description": "Catalogue-listed safety footwear configuration. Confirm the required construction and supporting documentation before quotation."
+  }
+]

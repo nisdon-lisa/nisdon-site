@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" role="img" aria-labelledby="title desc">
+  <title id="title">NISDON original mark lockups</title>
+  <desc id="desc">Professional horizontal and vertical NISDON logo lockups using the supplied N S D shield artwork unchanged.</desc>
+  <rect width="1600" height="760" fill="#fff"/>
+  <!-- Primary filing and website lockup: the supplied shield artwork is placed without redrawing or alteration. -->
+  <image href="nisdon-shield-mark.png" x="118" y="104" width="315" height="333" preserveAspectRatio="xMidYMid meet"/>
+  <rect x="494" y="157" width="10" height="226" fill="#E8752A"/>
+  <text x="567" y="283" fill="#164B91" font-family="Arial, Helvetica, sans-serif" font-size="185" font-weight="800" letter-spacing="7">NISDON</text>
+  <rect x="574" y="326" width="806" height="9" fill="#164B91"/>
+  <!-- A restrained divider distinguishes the secondary vertical arrangement from the main registration lockup. -->
+  <path d="M120 504H1480" stroke="#D9DEE5" stroke-width="2"/>
+  <image href="nisdon-shield-mark.png" x="562" y="538" width="112" height="118" preserveAspectRatio="xMidYMid meet"/>
+  <text x="716" y="613" fill="#164B91" font-family="Arial, Helvetica, sans-serif" font-size="87" font-weight="800" letter-spacing="4">NISDON</text>
+  <rect x="719" y="634" width="414" height="6" fill="#E8752A"/>
+</svg>

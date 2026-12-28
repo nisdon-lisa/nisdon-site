@@ -1,0 +1,64 @@
+
+  VITE v8.3.0  ready in 269 ms
+
+  ➜  Local:   http://127.0.0.1:5176/
+  ➜  press h + enter to show help
+17:53:35 [vite] (client) hmr update /src/App.jsx
+17:53:36 [vite] (client) hmr update /src/components/ProductDetail.jsx
+18:59:46 [vite] (client) hmr update /src/components/ProductDetail.jsx
+18:59:46 [vite] (client) hmr update /src/App.jsx
+18:59:48 [vite] (client) hmr update /src/App.jsx, /src/components/ProductDetail.jsx, /src/components/CatalogueBrowser.jsx
+18:59:48 [vite] (client) hmr update /src/styles.css
+19:00:31 [vite] (client) hmr update /src/App.jsx, /src/components/ProductDetail.jsx, /src/components/CatalogueBrowser.jsx
+19:20:02 [vite] (client) hmr update /src/App.jsx
+19:20:03 [vite] (client) hmr update /src/App.jsx, /src/components/ProductDetail.jsx, /src/components/CatalogueBrowser.jsx
+19:26:21 [vite] (client) hmr update /src/components/ProductDetail.jsx
+19:26:22 [vite] (client) hmr update /src/App.jsx
+19:36:54 [vite] (client) hmr update /src/App.jsx, /src/editor/EditorApp.jsx
+19:40:45 [vite] (client) hmr update /src/styles.css
+20:00:54 [vite] (client) hmr update /src/App.jsx
+20:00:54 [vite] (client) hmr update /src/App.jsx
+20:00:54 [vite] (client) hmr update /src/App.jsx
+20:00:54 [vite] (client) hmr update /src/App.jsx
+20:00:54 [vite] (client) hmr update /src/App.jsx
+20:01:14 [vite] (client) hmr update /src/App.jsx
+20:01:15 [vite] (client) hmr update /src/App.jsx
+20:01:15 [vite] (client) hmr invalidate /src/App.jsx Could not Fast Refresh (new export)
+20:01:15 [vite] (client) page reload src/App.jsx
+20:03:21 [vite] (client) hmr update /src/components/ProductDetail.jsx
+20:03:21 [vite] (client) hmr update /src/styles.css
+20:04:04 [vite] (client) hmr update /src/components/ProductDetail.jsx
+20:04:36 [vite] (client) hmr update /src/components/ProductDetail.jsx
+20:07:53 [vite] (client) hmr update /src/App.jsx
+20:07:53 [vite] (client) hmr invalidate /src/App.jsx Could not Fast Refresh ("productGalleryImages" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+20:07:53 [vite] (client) page reload src/App.jsx
+20:08:11 [vite] (client) hmr update /src/App.jsx
+20:08:11 [vite] (client) hmr update /src/App.jsx
+20:08:11 [vite] (client) hmr invalidate /src/App.jsx Could not Fast Refresh ("productGalleryImages" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+20:08:11 [vite] (client) page reload src/App.jsx
+20:08:11 [vite] (client) hmr update /src/App.jsx
+20:08:11 [vite] (client) hmr invalidate /src/App.jsx Could not Fast Refresh ("productGalleryImages" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+20:08:11 [vite] (client) page reload src/App.jsx
+20:08:11 [vite] (client) hmr update /src/App.jsx
+20:08:11 [vite] (client) hmr invalidate /src/App.jsx Could not Fast Refresh ("productGalleryImages" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+20:08:11 [vite] (client) page reload src/App.jsx
+20:08:27 [vite] (client) hmr update /src/App.jsx
+20:08:27 [vite] (client) hmr invalidate /src/App.jsx Could not Fast Refresh ("productGalleryImages" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+20:08:27 [vite] (client) page reload src/App.jsx
+20:08:42 [vite] (client) hmr update /src/App.jsx
+20:08:42 [vite] (client) hmr update /src/App.jsx
+20:08:42 [vite] (client) hmr update /src/App.jsx
+20:08:42 [vite] (client) hmr update /src/App.jsx
+20:08:42 [vite] (client) hmr update /src/App.jsx
+20:08:42 [vite] (client) hmr invalidate /src/App.jsx Could not Fast Refresh ("productGalleryImages" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+20:08:42 [vite] (client) page reload src/App.jsx
+20:24:32 [vite] (client) hmr update /src/components/ProductDetail.jsx
+20:24:33 [vite] (client) hmr update /src/styles.css
+20:37:20 [vite] (client) hmr update /src/styles.css
+20:39:43 [vite] (client) hmr update /src/components/ProductDetail.jsx
+20:39:44 [vite] (client) hmr update /src/styles.css
+20:49:05 [vite] (client) hmr update /src/components/ProductDetail.jsx
+20:49:06 [vite] (client) hmr update /src/styles.css
+10:06:41 [vite] (client) hmr update /src/App.jsx
+10:06:41 [vite] (client) hmr invalidate /src/App.jsx Could not Fast Refresh ("productGalleryImages" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+10:06:41 [vite] (client) page reload src/App.jsx

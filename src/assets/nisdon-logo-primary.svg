@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" role="img" aria-labelledby="title desc">
+  <title id="title">NISDON primary logo</title>
+  <desc id="desc">A navy protective shield with a safety-orange edge and an angular N monogram, followed by the NISDON wordmark.</desc>
+  <!-- Clear space: keep at least the height of the N crossbar around this lockup. -->
+  <g transform="translate(58 42)">
+    <!-- Shield: deliberately broad, simple silhouette for embroidery and small-format use. -->
+    <path fill="#174A8B" d="M150 0 276 56v118c0 78-45 145-126 190C69 319 24 252 24 174V56L150 0Z"/>
+    <!-- Safety-orange edge keeps the shield asymmetric without overcomplicating the monogram. -->
+    <path fill="#E8752A" d="M276 56v118c0 78-45 145-126 190V0l126 56Zm-37 30-52-23v242c32-31 52-77 52-131V86Z"/>
+    <!-- Angular N, cut from the shield in white for a high-contrast registered mark. -->
+    <path fill="#FFF" d="M76 93h39l73 101V93h40v176h-39l-73-101v101H76V93Z"/>
+    <!-- A small navy counter preserves a crisp, engineered N construction. -->
+    <path fill="#174A8B" d="M116 113v45l72 99v-45l-72-99Z"/>
+  </g>
+  <g fill="#142338">
+    <text x="405" y="230" font-family="Arial, Helvetica, sans-serif" font-size="146" font-weight="800" letter-spacing="9">NISDON</text>
+    <rect x="409" y="274" width="838" height="8" fill="#E8752A"/>
+    <text x="411" y="332" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="7" fill="#174A8B">PROTECTIVE FOOTWEAR</text>
+  </g>
+</svg>
